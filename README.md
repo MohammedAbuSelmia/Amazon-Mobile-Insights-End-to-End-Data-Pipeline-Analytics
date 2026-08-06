@@ -99,9 +99,3 @@ Custom DAX measures were created to power the report, including:
 4. Open `Mobile Brand Performance Insights.pbip` in Power BI Desktop (this loads both the Report and the Semantic Model) and refresh the data source to point to your SQL Server table.
 
 ---
-
-##  Possible Next Steps
-- Add a time/trend dimension if review dates become available.
-- Build a sentiment score from the `Reviews` text column.
-- Fix the minor naming inconsistencies in the data model (`Amzon_Mobile_Insights` → `Amazon_Mobile_Insights`, `Averge price` → `Average Price`) for cleaner documentation and easier maintenance.
-- Automate the Power BI refresh on a schedule (Power BI Service / Gateway).
